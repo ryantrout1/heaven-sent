@@ -52,3 +52,12 @@ test('the committed facts file reads, with all seven days of hours', () => {
   assert.equal(b.name, 'Heaven Sent Beauty');
   assert.ok(Array.isArray(b.hoursLines) && b.hoursLines.length === 7);
 });
+
+// Nov 29, 2026: the engine writes the brand's Google review link; the footer asks everyone the same way.
+test('shows the Google review link only when the engine wrote one', async () => {
+  const { reviewLinkHtml } = await import('../lib/business.mjs');
+  const link = 'https://search.google.com/local/writereview?placeid=ChIJn3bjFa41K4cRRtEhKmlu-2o';
+  assert.equal(reviewLinkHtml(mergeBusiness(null)), '');
+  assert.equal(reviewLinkHtml(mergeBusiness({ reviewLink: 'https://example.com/x' })), '');
+  assert.equal(reviewLinkHtml(mergeBusiness({ reviewLink: link })), `<a href="${link}" target="_blank" rel="noopener noreferrer">Review us on Google →</a>`);
+});
