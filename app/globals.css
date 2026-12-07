@@ -1415,6 +1415,20 @@ html, body { background: #1a1410; }
   margin-bottom: 2px;
 }
 
+/* hero: living portrait (the still photo with only Jayslyn moving) and the handwritten greeting */
+.v4 .hero-art .blob { overflow: hidden; }
+.v4 .hero-art .blob-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 15%; display: block; }
+.v4 .hero-art .hello { position: absolute; z-index: 4; top: 5%; left: -9%; margin: 0; transform: rotate(-7deg); pointer-events: none;
+  font-family: 'Great Vibes', cursive; font-size: clamp(34px, 3.6vw, 54px); line-height: 1.1; color: var(--rose-deep); white-space: nowrap;
+  text-shadow: 0 0 10px rgba(246,239,230,.95), 0 0 22px rgba(246,239,230,.8); }
+.v4 .hero-art .hello span { display: inline-block; padding: 0 .15em; clip-path: inset(-30% 100% -30% -10%); animation: hsbWrite 2s cubic-bezier(.5,.1,.35,1) 1.7s forwards; }
+@keyframes hsbWrite { to { clip-path: inset(-30% -10% -30% -10%); } }
+@media (max-width: 640px) { .v4 .hero-art .hello { top: -6%; left: 1%; font-size: 32px; } }
+@media (prefers-reduced-motion: reduce) {
+  .v4 .hero-art .blob-video { display: none; }
+  .v4 .hero-art .hello span { animation: none; clip-path: none; }
+}
+
 /* trust strip — auto-scrolling marquee */
 .v4 .trust {
   background: var(--cream-2);
