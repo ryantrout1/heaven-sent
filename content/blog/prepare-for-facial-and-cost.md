@@ -4,6 +4,7 @@ description: "Simple prep tips before your facial and a breakdown of facial pric
 seoTitle: "How to Prepare for a Facial and Cost"
 path: "/blog/prepare-for-facial-and-cost"
 date: 2026-11-09
+updated: 2026-12-25
 image: "/images/img-a7d4936284.jpg"
 imageAlt: "A client relaxing on the treatment bed with a cream mask on her face"
 ---
@@ -39,13 +40,14 @@ Skin can feel a little more reactive right after a facial, especially with exfol
 Facial pricing depends on the type of treatment. At Heaven Sent Beauty in Buckeye, Arizona:
 
 - Customized and Targeted Treatments, $90 each: the Customized Facial, Hydrating Facial, Acne Facial, and Anti-Aging Facial
-- Specialty Facials, $95 each: the Dermaplaning Facial, Fire and Ice Skin Detox, Ultimate Firming Facial, and Desert Detox Facial
-- Heavenly 90-Minute Facial: $120
-- Nano Needling Facial: $115
+- Dermaplaning Facial: $100
+- Fire and Ice Skin Detox: $95
+- Ultimate Firming Facial: $90
+- Golden Honey Hydrating Facial: $85
 - Express Facial, thirty-five minutes: $50
 - Men's Facial, forty-five minutes: $70
 - Back Facial: $115
-- Add-ons, $15 each, including the Coffee Eye Mask Ritual, a caffeine-infused eye treatment for tired eyes
+- Add-ons, $15 each: Dermaplaning, LED Light Therapy, and High Frequency
 
 Because every treatment is built around the person receiving it, the right facial for you might not be the priciest one on the list. A quick consult can help you land on the option that fits your skin and your goals.
 
