@@ -9,7 +9,7 @@ date: 2026-12-06
 
 ## What a brow tint does
 
-A brow tint adds color and fullness to your brow hairs, giving you a natural, longer-lasting shape without needing pencil or powder every morning. It works with the brows you already have, filling in sparse spots visually and giving definition to hairs that are naturally light or fine. A brow tint on its own is $20.
+A brow tint adds color and fullness to your brow hairs, giving you a natural, longer-lasting shape without needing pencil or powder every morning. It works with the brows you already have, filling in sparse spots visually and giving definition to hairs that are naturally light or fine. A brow tint on its own is $15.
 
 ## Brow tint or brow lamination, or both
 
@@ -25,7 +25,7 @@ A tint fades gradually as your skin naturally exfoliates and your brow hairs she
 
 ## Pairing brow tint with shaping
 
-Brow shaping is precision grooming that gives your brows a clear, tidy outline, and it is a separate service from tinting. Many clients combine the two, shaping first to clean up the line and tinting after to add color and fullness. Shaping alone is $20, and a tint alone is $20, so the two together give you a full, polished brow in one visit.
+Brow shaping is precision grooming that gives your brows a clear, tidy outline, and it is a separate service from tinting. Many clients combine the two, shaping first to clean up the line and tinting after to add color and fullness. Shaping alone is $20, and a tint alone is $15, so the two together give you a full, polished brow in one visit.
 
 ## Questions people ask before booking
 

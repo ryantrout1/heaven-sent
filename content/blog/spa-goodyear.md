@@ -17,7 +17,7 @@ Every treatment uses Skin Script Rx, a botanically-based product line, whether y
 
 ## Facials
 
-If you're not sure where to start, a Customized Facial is a good first booking. It's tailored to your skin's unique needs rather than a set routine, so you don't have to diagnose yourself before walking in. I also offer Hydrating, Acne, Anti-Aging and Dermaplaning facials, along with an Express option for a quicker refresh and a Men's Facial built for men's skin. Customized, Hydrating, Acne and Anti-Aging facials are $90 each, Dermaplaning is $100, Express is $50, Men's is $70, and a Back Facial is $115. A Facial Bundle of three is $240.
+If you're not sure where to start, a Customized Facial is a good first booking. It's tailored to your skin's unique needs rather than a set routine, so you don't have to diagnose yourself before walking in. I also offer Hydrating, Acne, Anti-Aging and Dermaplaning facials, along with an Express option for a quicker refresh and a Men's Facial built for men's skin. Customized, Hydrating, Acne and Anti-Aging facials are $90 each, Dermaplaning is $95, Express is $50, Men's is $70, and a Back Facial is $115. A Facial Bundle of three is $240.
 
 If dermaplaning interests you, tell me ahead of time about any active breakouts, irritation or sunburn. I'll be honest about whether it's a good fit that day.
 

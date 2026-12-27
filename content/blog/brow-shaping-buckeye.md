@@ -27,7 +27,7 @@ Brow shaping gives you a clear, tidy outline. A brow tint adds color and fullnes
 
 ## Pricing
 
-Brow Shaping is $20. Brow Tint is $20. Brow Lamination is $60. If you're not sure which combination makes sense for your brows, mention what you're hoping for when you book and we'll figure it out together.
+Brow Shaping is $20. Brow Tint is $15. Brow Lamination is $60. If you're not sure which combination makes sense for your brows, mention what you're hoping for when you book and we'll figure it out together.
 
 ## Questions, answered
 

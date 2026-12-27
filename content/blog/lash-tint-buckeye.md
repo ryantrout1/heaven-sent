@@ -11,7 +11,7 @@ date: 2026-10-26
 
 A lash tint darkens your natural lashes, adding definition and depth without mascara. It is a simple service, but it makes a real difference in how awake and put-together your eyes look first thing in the morning. If you have light, blonde, or fine lashes, a tint can make them more visible without any extensions added.
 
-At Heaven Sent Beauty, a lash tint is $20. It is one of the quieter, quicker services on the menu, but it still gets the same unhurried care as everything else. You are the only client in the room, so there is no rushing through the process.
+At Heaven Sent Beauty, a lash tint is $15. It is one of the quieter, quicker services on the menu, but it still gets the same unhurried care as everything else. You are the only client in the room, so there is no rushing through the process.
 
 ## Lash tint or lash lift?
 

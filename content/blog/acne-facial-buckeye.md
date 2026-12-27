@@ -23,7 +23,7 @@ You leave with a simple aftercare plan, not a list of products you have to figur
 
 If you're not sure which facial fits, a Customized Facial is a good place to start. It's tailored to your skin's unique needs so you don't have to pick a category before we've even talked. Between the two, I'll help you land on the right one once I see what's going on.
 
-For anyone dealing with active breakouts alongside other concerns, like dullness or early fine lines, other options on the menu include Hydrating, Anti-Aging and Dermaplaning facials, each $90 or $100. A Facial Bundle of three Customized Facials, spaced four weeks apart, is $240 for ongoing care over time.
+For anyone dealing with active breakouts alongside other concerns, like dullness or early fine lines, other options on the menu include Hydrating, Anti-Aging and Dermaplaning facials, each $90 or $95. A Facial Bundle of three Customized Facials, spaced four weeks apart, is $240 for ongoing care over time.
 
 ## Questions I Hear Often
 

@@ -40,14 +40,16 @@ Skin can feel a little more reactive right after a facial, especially with exfol
 Facial pricing depends on the type of treatment. At Heaven Sent Beauty in Buckeye, Arizona:
 
 - Customized and Targeted Treatments, $90 each: the Customized Facial, Hydrating Facial, Acne Facial, and Anti-Aging Facial
-- Dermaplaning Facial: $100
+- Dermaplaning Facial: $95
 - Fire and Ice Skin Detox: $95
-- Ultimate Firming Facial: $90
-- Golden Honey Hydrating Facial: $85
+- Ultimate Firming Facial: $95
+- Desert Detox Facial: $95
+- Heavenly 90 Minute Facial: $120
+- Nano Needling Facial: $115
 - Express Facial, thirty-five minutes: $50
 - Men's Facial, forty-five minutes: $70
 - Back Facial: $115
-- Add-ons, $15 each: Dermaplaning, LED Light Therapy, and High Frequency
+- Add-ons, $15 each: Dermaplaning, LED Light Therapy, High Frequency, and the Coffee Eye Mask Ritual
 
 Because every treatment is built around the person receiving it, the right facial for you might not be the priciest one on the list. A quick consult can help you land on the option that fits your skin and your goals.
 

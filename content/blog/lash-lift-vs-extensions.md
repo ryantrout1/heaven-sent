@@ -40,7 +40,7 @@ Whatever you choose, every lash appointment starts with a quiet conversation abo
 ## Lash Lift and Extension Pricing
 
 - Lash Lift: $50
-- Lash Tint: $20
+- Lash Tint: $15
 - Classic Extensions: $100, Classic Fill: $50
 - Hybrid Extensions: $110, Hybrid Fill: $55
 - Volume Extensions: $120, Volume Fill: $60

@@ -27,7 +27,7 @@ If you love your natural lash length but want it to look more awake and curled w
 
 ## Pricing
 
-A Lash Lift is $50. A Lash Tint can be added for $20 if you would like a bit more depth and definition alongside the lift. You can see this and all of my brow and lash services on the [lashes page](/services/lashes).
+A Lash Lift is $50. A Lash Tint can be added for $15 if you would like a bit more depth and definition alongside the lift. You can see this and all of my brow and lash services on the [lashes page](/services/lashes).
 
 ## Caring for your lift afterward
 

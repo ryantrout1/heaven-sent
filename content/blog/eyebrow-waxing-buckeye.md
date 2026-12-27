@@ -19,7 +19,7 @@ I see one client at a time in my studio in downtown Buckeye, Arizona, so your ap
 
 Every visit starts with a quiet conversation about the shape you're going for and how your brows have grown in. From there I work in small sections, keeping things comfortable as I go. Once the shaping is done, I'll walk you through simple aftercare so your skin stays calm.
 
-Brow Shaping is $20. If you want more depth added to the shape, a Brow Tint can be added for $20, and it enhances color and fullness for a natural, longer-lasting look.
+Brow Shaping is $20. If you want more depth added to the shape, a Brow Tint can be added for $15, and it enhances color and fullness for a natural, longer-lasting look.
 
 ## Brow Shaping and Brow Lamination, Together or Apart
 
