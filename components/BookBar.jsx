@@ -19,7 +19,7 @@ export default function BookBar({ href }) {
     return () => io.disconnect();
   }, []);
   return (
-    <a ref={ref} className="book-bar" href={href} target="_blank" rel="noopener noreferrer">
+    <a ref={ref} className="book-bar" href={href}>
       Book now <span aria-hidden="true">→</span>
     </a>
   );

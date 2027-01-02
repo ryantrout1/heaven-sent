@@ -25,9 +25,12 @@ test('sitemap with no articles lists only the site pages, without lastmod, and n
     'https://www.heavensentbeautyspa.com/services/waxing',
     'https://www.heavensentbeautyspa.com/about',
     'https://www.heavensentbeautyspa.com/contact',
+    'https://www.heavensentbeautyspa.com/book',
+    'https://www.heavensentbeautyspa.com/privacy',
+    'https://www.heavensentbeautyspa.com/terms',
   ]);
   assert.ok(e.every((x) => x.lastModified === undefined));
-  assert.deepEqual(STATIC_PAGES, ['/', '/services', '/services/facials', '/services/lashes', '/services/brows', '/services/waxing', '/about', '/contact']);
+  assert.deepEqual(STATIC_PAGES, ['/', '/services', '/services/facials', '/services/lashes', '/services/brows', '/services/waxing', '/about', '/contact', '/book', '/privacy', '/terms']);
 });
 
 test('sitemap lists /blog and every article with lastmod from updated, else date', () => {

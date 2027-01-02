@@ -1,6 +1,6 @@
 import { SERVICE_SLUGS, SERVICE_PAGES } from '../lib/service-pages.mjs';
 import { PAGE_META } from '../lib/page-meta.mjs';
-import { VAGARO_URL } from '../lib/site.mjs';
+import { BOOK_URL } from '../lib/site.mjs';
 import { BUSINESS, addressOneLine, hoursSummary } from '../lib/business.mjs';
 
 const LABEL = { facials: 'Facials', lashes: 'Lashes', brows: 'Brows', waxing: 'Waxing' };
@@ -19,7 +19,7 @@ export default function ServicePage({ model, related = [] }) {
           <div className="svc-eyebrow">Heaven Sent Beauty</div>
           <h1>{model.h1}</h1>
           {model.intro.map((t) => <p key={t}>{t}</p>)}
-          <a className="svc-cta" href={VAGARO_URL} target="_blank" rel="noopener noreferrer">Book {LABEL[model.slug].toLowerCase()}</a>
+          <a className="svc-cta" href={`${BOOK_URL}?for=${model.slug}`}>Book {LABEL[model.slug].toLowerCase()}</a>
         </div>
 
         <section className="svc-cat sp-block" aria-labelledby="sp-menu">
@@ -67,7 +67,7 @@ export default function ServicePage({ model, related = [] }) {
             {others.map((s) => <li key={s}><a href={SERVICE_PAGES[s].path}>{SERVICE_PAGES[s].h1}</a></li>)}
             <li><a href="/services">Every service, package and add-on</a></li>
           </ul>
-          <a className="svc-cta" href={VAGARO_URL} target="_blank" rel="noopener noreferrer">Book an appointment</a>
+          <a className="svc-cta" href={`${BOOK_URL}?for=${model.slug}`}>Book an appointment</a>
         </section>
         <div className="svc-foot">{hoursSummary() ? `Open ${hoursSummary()}.` : 'Hours are by appointment.'} Call {BUSINESS.phone} or book online. {addressOneLine()}.</div>
       </main>

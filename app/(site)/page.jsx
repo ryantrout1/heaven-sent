@@ -4,7 +4,7 @@ import Footer from '../../components/Footer';
 import Section from '../../components/Section';
 import ReviewWall from '../../components/ReviewWall';
 import BookBar from '../../components/BookBar';
-import { VAGARO_URL } from '../../lib/site.mjs';
+import { BOOK_URL } from '../../lib/site.mjs';
 import { pageMetadata } from '../../lib/page-meta.mjs';
 import { beautySalonJsonLd } from '../../lib/local-business.mjs';
 import { jsonLdString } from '../../lib/blog-schema.mjs';
@@ -22,7 +22,7 @@ export default function Home() {
       <ReviewWall />
       <Section version="v4" html={sections.about + sections.book + sections.gallery} />
       <Footer />
-      <BookBar href={VAGARO_URL} />
+      <BookBar href={BOOK_URL} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(beautySalonJsonLd()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(websiteJsonLd()) }} />
     </>

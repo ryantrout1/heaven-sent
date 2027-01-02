@@ -51,7 +51,7 @@ export default function Contact() {
               <h2 style={h2s}>{CONTACT_COPY.findHeading}</h2>
               <p style={{ ...body, margin: 0 }}>{CONTACT_COPY.findText}</p>
             </div>
-            <a href={BUSINESS.bookingLink} target="_blank" rel="noopener noreferrer" style={cta}>Book an Appointment</a>
+            <a href="/book" style={cta}>Book an Appointment</a>
           </div>
         </section>
       </div>
